@@ -271,7 +271,7 @@ def main_buttons():
         url=f"https://t.me/{BOT_USERNAME}?startgroup=s&delete_message+manage_video_chats_message+invite_users"))
     kb.row(InlineKeyboardButton("𝐂𝐇𝐀𝐍𝐍𝐄𝐋", url=CHANNEL_URL),
            InlineKeyboardButton(" 𝐒𝐔𝐏𝐏𝐎𝐑𝐓 ", url=SUPPORT_URL))
-    kb.row(InlineKeyboardButton("𝐎𝐖𝐍𝐄𝐑", url=BOT_999_URL),
+    kb.row(InlineKeyboardButton("𝟗𝟗𝟗", url=BOT_999_URL),
            InlineKeyboardButton("𝐀𝐥𝐥 𝐁𝐎𝐓", url=ALL_BOT_URL))
     return kb
 
